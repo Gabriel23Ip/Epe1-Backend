@@ -1,0 +1,16 @@
+{% extends 'socios/base.html' %}
+{% block content %}
+
+<h1>Listado de Organizaciones Sociales disponibles</h1>
+<ul>
+    {% for org in organizaciones %}
+    <li>
+        <a href="{% url 'detalle' org.id %}">Ver detalles</a>
+        <h3>{{ org.nombre }}</h3>
+        <p>Tipo de Organización: {{ org.tipo }}</p>
+    </li>
+    {% empty %}
+    <p>No existen organizaciones registradas</p>
+    {% endfor %}
+    </ul>
+{% endblock %}

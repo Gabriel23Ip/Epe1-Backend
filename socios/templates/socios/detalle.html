@@ -1,0 +1,12 @@
+{% extends 'socios/base.html' %}
+{% block content %}
+
+<h1>{{ org.nombre }}</h1>
+<hr>
+<p><strong>Tipo: </strong> {{ org.tipo }}</p>
+<p><strong>Dirección: </strong> {{ org.direccion }}</p>
+<p><strong>Contacto: </strong> {{ org.contacto }}</p>
+<p><strong>Descripción: </strong> {{ org.descripcion }}</p>
+<br>
+<a href="{% url 'index' %}" >Volver al listado</a>
+{% endblock %}
